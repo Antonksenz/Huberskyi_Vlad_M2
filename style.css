@@ -1,0 +1,21 @@
+body{
+  font-family: sans-serif;
+  background-color: green; 
+  text-align: center;
+}
+
+img{
+    width: 300px;
+
+}
+
+p{
+    text-align: center;
+    font-size: 25px;
+}
+
+h1{
+    background-color: purple;
+    padding: 15px;
+    color: red;
+}
